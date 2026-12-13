@@ -35,7 +35,7 @@ FE108 is featured in
 ### **Download**
 -----------------------------------------------------------------------------------------
 
-[Application for Access for Non-Commercial Use](http://fe108.dluticcd.com/)
+[Application for Access for Non-Commercial Use](http://iccddlut.com/dataset)
 
 
 ### **How to use FE108**
